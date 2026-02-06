@@ -1,0 +1,15 @@
+{
+  "artifact_type": "program_profile",
+  "required_sections": [
+    "Program Overview",
+    "Scope",
+    "In-Scope Asset Classes",
+    "Out-of-Scope",
+    "Submission Rules",
+    "Jira-Specific Notes",
+    "References"
+  ],
+  "required_frontmatter": [
+    "program_id"
+  ]
+}

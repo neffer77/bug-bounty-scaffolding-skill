@@ -1,0 +1,29 @@
+{
+  "artifact_type": "finding_candidate",
+  "required_sections": [
+    "Executive Summary",
+    "Reproduction Steps",
+    "Evidence",
+    "Impact",
+    "Exploitability and Prerequisites",
+    "Duplicate Risk Assessment",
+    "Recommended Fix",
+    "References"
+  ],
+  "required_frontmatter": [
+    "session_id",
+    "finding_id",
+    "severity"
+  ],
+  "allowed_severity": [
+    "critical",
+    "high",
+    "medium",
+    "low",
+    "info",
+    "tbd"
+  ],
+  "must_link": [
+    "session_file"
+  ]
+}

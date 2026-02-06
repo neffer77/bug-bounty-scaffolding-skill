@@ -1,0 +1,18 @@
+{
+  "artifact_type": "test_session",
+  "required_sections": [
+    "Session Objective",
+    "Hypothesis",
+    "Preconditions",
+    "Test Steps",
+    "Captured Evidence",
+    "Outcomes",
+    "Next Actions"
+  ],
+  "required_frontmatter": [
+    "session_id"
+  ],
+  "must_link": [
+    "session_file"
+  ]
+}

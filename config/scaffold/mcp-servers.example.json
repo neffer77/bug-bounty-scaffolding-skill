@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "scaffold-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@agiflowai/scaffold-mcp"
+      ]
+    },
+    "architect-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@agiflowai/architect-mcp"
+      ]
+    },
+    "one-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@agiflowai/one-mcp"
+      ]
+    }
+  }
+}

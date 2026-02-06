@@ -1,0 +1,12 @@
+{
+  "namespace": "jira-bounty",
+  "commonRules": "common.rules.json",
+  "artifactRules": {
+    "program_profile": "program_profile.rules.json",
+    "target_profile": "target_profile.rules.json",
+    "test_session": "test_session.rules.json",
+    "finding_candidate": "finding_candidate.rules.json",
+    "submission_packet": "submission_packet.rules.json",
+    "postmortem_learning": "postmortem_learning.rules.json"
+  }
+}

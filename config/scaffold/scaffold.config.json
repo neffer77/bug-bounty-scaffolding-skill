@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "namespace": "jira-bounty",
+  "templatePath": "templates/scaffold/jira-bounty",
+  "rulesPath": "templates/scaffold-rules/jira-bounty",
+  "schemaPath": "config/schemas",
+  "outputRoots": [
+    "programs",
+    "targets",
+    "reports",
+    "logs"
+  ],
+  "validation": {
+    "strict": false,
+    "writeReportTo": "logs/scaffold-validation/latest.json"
+  },
+  "mcp": {
+    "scaffoldPackage": "@agiflowai/scaffold-mcp",
+    "architectServer": "architect-mcp",
+    "oneServer": "one-mcp",
+    "aliasesFile": "config/scaffold/one-mcp-aliases.json"
+  }
+}

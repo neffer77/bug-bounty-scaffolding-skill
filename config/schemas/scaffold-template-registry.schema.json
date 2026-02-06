@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bug-bounty.local/schemas/scaffold-template-registry.schema.json",
+  "title": "Scaffold Template Registry",
+  "type": "object",
+  "required": [
+    "namespace",
+    "artifacts"
+  ],
+  "properties": {
+    "namespace": {
+      "type": "string"
+    },
+    "artifacts": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "template",
+          "output"
+        ],
+        "properties": {
+          "template": {
+            "type": "string"
+          },
+          "output": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

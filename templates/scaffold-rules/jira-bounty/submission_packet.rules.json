@@ -1,0 +1,20 @@
+{
+  "artifact_type": "submission_packet",
+  "required_sections": [
+    "Submission Summary",
+    "Program and Target",
+    "Reproduction",
+    "Impact",
+    "Supporting Evidence",
+    "Severity Assessment",
+    "Timeline and Disclosure Notes",
+    "Follow-up Checklist"
+  ],
+  "required_frontmatter": [
+    "finding_id",
+    "submission_id"
+  ],
+  "must_link": [
+    "finding_file"
+  ]
+}

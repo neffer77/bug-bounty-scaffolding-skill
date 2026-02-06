@@ -1,0 +1,15 @@
+{
+  "artifact_type": "postmortem_learning",
+  "required_sections": [
+    "What Happened",
+    "Root Cause Insights",
+    "What Worked",
+    "What Failed",
+    "Reusable Patterns",
+    "Template and Rule Updates",
+    "Next Sprint Actions"
+  ],
+  "required_frontmatter": [
+    "session_id"
+  ]
+}

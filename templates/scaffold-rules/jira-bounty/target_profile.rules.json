@@ -1,0 +1,15 @@
+{
+  "artifact_type": "target_profile",
+  "required_sections": [
+    "Target Snapshot",
+    "Environment and Deployment",
+    "Attack Surface Checklist",
+    "High-Value Jira Flows",
+    "CVE and Research Alignment",
+    "Testing Notes"
+  ],
+  "required_frontmatter": [
+    "program_id",
+    "target_id"
+  ]
+}

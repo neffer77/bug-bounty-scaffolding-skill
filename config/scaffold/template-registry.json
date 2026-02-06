@@ -1,0 +1,29 @@
+{
+  "namespace": "jira-bounty",
+  "artifacts": {
+    "program_profile": {
+      "template": "program_profile.md.tpl",
+      "output": "programs/{{program_id}}/profiles/{{artifact_id}}.md"
+    },
+    "target_profile": {
+      "template": "target_profile.md.tpl",
+      "output": "targets/{{target_id}}/profiles/{{artifact_id}}.md"
+    },
+    "test_session": {
+      "template": "test_session.md.tpl",
+      "output": "targets/{{target_id}}/sessions/{{artifact_id}}.md"
+    },
+    "finding_candidate": {
+      "template": "finding_candidate.md.tpl",
+      "output": "targets/{{target_id}}/findings/{{artifact_id}}.md"
+    },
+    "submission_packet": {
+      "template": "submission_packet.md.tpl",
+      "output": "reports/submissions/{{artifact_id}}.md"
+    },
+    "postmortem_learning": {
+      "template": "postmortem_learning.md.tpl",
+      "output": "reports/postmortems/{{artifact_id}}.md"
+    }
+  }
+}

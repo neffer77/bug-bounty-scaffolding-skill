@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+CMD="${1:-}"
+if [[ -z "${CMD}" ]]; then
+  echo "usage: scaffold-workflow <scaffold:init|scaffold:health|scaffold:set-template-path|scaffold:set-rules-path|scaffold:get-template-path|scaffold:get-rules-path|scaffold:new-program|scaffold:new-target|scaffold:start-session|scaffold:new-finding|scaffold:prepare-submission|scaffold:new-postmortem|scaffold:validate|scaffold:stats> [args...]"
+  exit 1
+fi
+shift || true
+
+case "${CMD}" in
+  scaffold:init) "${SCRIPT_DIR}/scaffold" init "$@" ;;
+  scaffold:health) "${SCRIPT_DIR}/scaffold" health "$@" ;;
+  scaffold:set-template-path) "${SCRIPT_DIR}/scaffold" set-template-path "$@" ;;
+  scaffold:set-rules-path) "${SCRIPT_DIR}/scaffold" set-rules-path "$@" ;;
+  scaffold:get-template-path) "${SCRIPT_DIR}/scaffold" get-template-path "$@" ;;
+  scaffold:get-rules-path) "${SCRIPT_DIR}/scaffold" get-rules-path "$@" ;;
+  scaffold:new-program) "${SCRIPT_DIR}/scaffold" new-program "$@" ;;
+  scaffold:new-target) "${SCRIPT_DIR}/scaffold" new-target "$@" ;;
+  scaffold:start-session) "${SCRIPT_DIR}/scaffold" start-session "$@" ;;
+  scaffold:new-finding) "${SCRIPT_DIR}/scaffold" new-finding "$@" ;;
+  scaffold:prepare-submission) "${SCRIPT_DIR}/scaffold" prepare-submission "$@" ;;
+  scaffold:new-postmortem) "${SCRIPT_DIR}/scaffold" new-postmortem "$@" ;;
+  scaffold:validate) "${SCRIPT_DIR}/scaffold" validate "$@" ;;
+  scaffold:stats) "${SCRIPT_DIR}/scaffold" stats "$@" ;;
+  *)
+    echo "unknown workflow command: ${CMD}"
+    exit 1
+    ;;
+esac

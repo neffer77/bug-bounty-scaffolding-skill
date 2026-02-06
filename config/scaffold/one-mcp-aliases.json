@@ -1,0 +1,13 @@
+{
+  "aliases": {
+    "ctx_target": "targets/{{target_id}}",
+    "ctx_session": "targets/{{target_id}}/sessions/{{session_id}}.md",
+    "ctx_finding": "targets/{{target_id}}/findings/{{finding_id}}.md"
+  },
+  "indexRoots": [
+    "programs",
+    "targets",
+    "reports",
+    "templates/scaffold"
+  ]
+}

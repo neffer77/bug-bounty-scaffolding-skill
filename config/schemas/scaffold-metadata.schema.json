@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bug-bounty.local/schemas/scaffold-metadata.schema.json",
+  "title": "Scaffold Metadata",
+  "description": "Required frontmatter for scaffolded Jira bounty artifacts.",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "artifact_id",
+    "program_id",
+    "target_id",
+    "status",
+    "created_at",
+    "updated_at",
+    "owner",
+    "tags"
+  ],
+  "properties": {
+    "artifact_type": {
+      "type": "string",
+      "enum": [
+        "program_profile",
+        "target_profile",
+        "test_session",
+        "finding_candidate",
+        "submission_packet",
+        "postmortem_learning"
+      ]
+    },
+    "artifact_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "program_id": {
+      "type": "string",
+      "minLength": 2
+    },
+    "target_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "finding_id": {
+      "type": "string"
+    },
+    "submission_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "active",
+        "ready_for_submission",
+        "submitted",
+        "archived"
+      ]
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low",
+        "info",
+        "tbd"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

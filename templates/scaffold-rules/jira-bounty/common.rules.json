@@ -1,0 +1,21 @@
+{
+  "allowed_statuses": [
+    "draft",
+    "active",
+    "ready_for_submission",
+    "submitted",
+    "archived"
+  ],
+  "required_frontmatter": [
+    "artifact_type",
+    "artifact_id",
+    "program_id",
+    "target_id",
+    "status",
+    "created_at",
+    "updated_at",
+    "owner",
+    "tags",
+    "title"
+  ]
+}
